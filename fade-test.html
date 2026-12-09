@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta http-equiv="Content-Security-Policy" content="script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; object-src 'self'">
+
+	<title>Nathanael Shermett | Product Manager in Chicago</title>
+
+	<meta name="author" content="Nathanael Shermett">
+	<meta name="description" content="Chicago-based product manager, software engineer, and pianist. Passionate about coffee, space movies, politics, and saving the world.">
+	<meta name="robots" content="index, follow">
+	<meta name="theme-color" content="#001122" media="(prefers-color-scheme: dark)">
+	<meta name="theme-color" content="#E6ECF2" media="(prefers-color-scheme: light)">
+
+	<!-- Open Graph -->
+	<meta property="og:type" content="profile">
+	<meta property="og:site_name" content="Nathanael Shermett">
+	<meta property="og:title" content="Nathanael Shermett">
+	<meta property="og:description" content="Chicago-based product manager, software engineer, and pianist. Passionate about coffee, space movies, politics, and saving the world.">
+	<meta property="og:url" content="https://nathanael.shermett.me/">
+	<meta property="og:image" content="https://nathanael.shermett.me/images/nathanael.jpg">
+	<meta property="og:image:type" content="image/jpeg">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="1200">
+	<meta property="og:image:alt" content="Nathanael Shermett leaning on a white piano">
+	<meta property="og:locale" content="en_US">
+	<meta property="profile:first_name" content="Nathanael">
+	<meta property="profile:last_name" content="Shermett">
+
+	<!-- Twitter -->
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="Nathanael Shermett">
+	<meta name="twitter:description" content="Chicago-based product manager, software engineer, and pianist. Passionate about coffee, space movies, politics, and saving the world.">
+	<meta name="twitter:image" content="https://nathanael.shermett.me/images/nathanael.jpg">
+	<meta name="twitter:image:alt" content="Nathanael Shermett leaning on a white piano">
+
+	<link rel="canonical" href="https://nathanael.shermett.me/">
+	<link rel="me" href="https://mastodon.social/@NathanaelShermett">
+	<link rel="icon" href="favicon.ico" sizes="48x48">
+	<link rel="icon" href="images/icon.png" type="image/png" sizes="192x192">
+
+	<style>
+		/* Begin Google Fonts */
+		@font-face {
+			font-family: 'Lato';
+			font-style: normal;
+			font-weight: 300;
+			font-display: swap;
+			src: url(https://fonts.gstatic.com/s/lato/v24/S6u9w4BMUTPHh7USSwaPGR_p.woff2) format('woff2');
+			unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+		}
+
+		@font-face {
+			font-family: 'Lato';
+			font-style: normal;
+			font-weight: 300;
+			font-display: swap;
+			src: url(https://fonts.gstatic.com/s/lato/v24/S6u9w4BMUTPHh7USSwiPGQ.woff2) format('woff2');
+			unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+		}
+
+		@font-face {
+			font-family: 'Lato';
+			font-style: normal;
+			font-weight: 400;
+			font-display: swap;
+			src: url(https://fonts.gstatic.com/s/lato/v24/S6uyw4BMUTPHjxAwXjeu.woff2) format('woff2');
+			unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+		}
+
+		@font-face {
+			font-family: 'Lato';
+			font-style: normal;
+			font-weight: 400;
+			font-display: swap;
+			src: url(https://fonts.gstatic.com/s/lato/v24/S6uyw4BMUTPHjx4wXg.woff2) format('woff2');
+			unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+		}
+		/* End Google Fonts */
+
+		:root {
+			--font: Lato, system-ui, "Segoe UI", Roboto, Inter, sans-serif;
+			--text: #FFF;
+			--muted: #A9B8C8;
+			--accent: #8FC7FF;
+			--panel: rgba(6, 12, 20, .55);
+			--border: rgba(255, 255, 255, .14);
+			--button: rgba(255, 255, 255, .06);
+			--button-hover: rgba(255, 255, 255, .14);
+			--space: clamp(1.25rem, .75rem + 2vmin, 3.5rem);
+			--page: #012;
+			--overlay: radial-gradient(ellipse at center, rgba(0, 10, 20, .2) 0%, rgba(0, 6, 12, .8) 100%);
+			--shadow: 0 30px 80px rgba(0, 0, 0, .45);
+			--ring: rgba(255, 255, 255, .85);
+			color-scheme: light dark;
+		}
+
+		/* Light mode */
+		@media (prefers-color-scheme: light) {
+			:root {
+				--text: #0B1520;
+				--muted: #4A5B6C;
+				--accent: #0B5CAD;
+				--panel: rgba(255, 255, 255, .72);
+				--border: rgba(10, 20, 30, .12);
+				--button: rgba(10, 20, 30, .04);
+				--button-hover: rgba(10, 20, 30, .1);
+				--page: #E6ECF2;
+				--overlay: radial-gradient(ellipse at center, rgba(240, 245, 250, .35) 0%, rgba(225, 233, 241, .85) 100%);
+				--shadow: 0 30px 80px rgba(20, 40, 60, .25);
+				--ring: #FFF;
+			}
+		}
+
+		*, *:before, *:after {
+			box-sizing: border-box;
+			-webkit-touch-callout: none;
+			-webkit-user-select: none;
+			-moz-user-select: none;
+			-ms-user-select: none;
+			user-select: none;
+		}
+
+		html {
+			background-color: var(--page);
+		}
+
+		body {
+			color: var(--text);
+			display: grid;
+			font-family: var(--font);
+			font-weight: 300;
+			margin: 0;
+			min-height: 100vh;
+			min-height: 100svh;
+			padding: var(--space);
+			place-items: center;
+		}
+
+		/* Background */
+		body::before {
+			background:
+				var(--overlay),
+				var(--page) url('images/background.avif') no-repeat center / cover;
+			content: "";
+			inset: 0;
+			position: fixed;
+			z-index: -1;
+		}
+
+		a {
+			color: inherit;
+			outline: 0;
+		}
+
+		a:focus-visible {
+			outline: 2px solid var(--accent);
+			outline-offset: 3px;
+		}
+
+		/* Card */
+		main {
+			-webkit-backdrop-filter: blur(18px) saturate(140%);
+			backdrop-filter: blur(18px) saturate(140%);
+			align-items: center;
+			background-color: var(--panel);
+			border: 1px solid var(--border);
+			border-radius: clamp(1.25rem, 3vmin, 2.5rem);
+			box-shadow: var(--shadow);
+			display: flex;
+			flex-direction: column;
+			gap: var(--space);
+			max-width: 40rem;
+			padding: clamp(1.75rem, 5vmin, 6rem);
+			text-align: center;
+			width: 100%;
+		}
+
+		.portrait {
+			aspect-ratio: 1;
+			background-color: var(--ring);
+			border: 3px solid var(--ring);
+			border-radius: 50%;
+			box-shadow: 0 10px 30px rgba(0, 0, 0, .4);
+			flex: none;
+			overflow: hidden;
+			width: clamp(7rem, 18vmin, 11rem);
+		}
+
+		.portrait img {
+			display: block;
+			height: 100%;
+			object-fit: cover;
+			opacity: 0;
+			transition: opacity .4s;
+			width: 100%;
+		}
+
+		.portrait img.loaded {
+			opacity: 1;
+		}
+
+		.content {
+			display: flex;
+			flex-direction: column;
+			gap: var(--space);
+			width: 100%;
+		}
+
+		h1 {
+			cursor: default;
+			font-size: clamp(2.25rem, 1rem + 5.5vmin, 7rem);
+			font-weight: 300;
+			letter-spacing: -.01em;
+			line-height: 1.05;
+			margin: 0;
+			text-wrap: balance;
+		}
+
+		ul#tagline {
+			color: var(--muted);
+			cursor: default;
+			display: flex;
+			flex-wrap: wrap;
+			font-size: clamp(1rem, .75rem + 1.4vmin, 2.25rem);
+			justify-content: center;
+			list-style: none;
+			margin: .6em 0 0;
+			padding: 0;
+		}
+
+		ul#tagline li + li::before {
+			content: "\00B7";
+			margin: 0 .6em;
+			opacity: .6;
+		}
+
+		.bio {
+			color: var(--muted);
+			font-size: clamp(1rem, .75rem + 1.1vmin, 2rem);
+			line-height: 1.5;
+			margin: 0;
+			max-width: 34em;
+		}
+
+		/* Contact */
+		#contact {
+			border-top: 1px solid var(--border);
+			cursor: default;
+			display: flex;
+			flex-direction: column;
+			font-size: clamp(1rem, .75rem + 1.1vmin, 2rem);
+			gap: .35em;
+			padding-top: var(--space);
+		}
+
+		#contact .label {
+			color: var(--muted);
+			font-size: .85em;
+			letter-spacing: .08em;
+			text-transform: uppercase;
+		}
+
+		#contact .email {
+			-webkit-user-select: text;
+			-moz-user-select: text;
+			-ms-user-select: text;
+			user-select: text;
+			font-weight: 400;
+			text-decoration: none;
+		}
+
+		#contact .email:hover {
+			color: var(--accent);
+		}
+
+		/* Social */
+		#social {
+			display: flex;
+			flex-wrap: wrap;
+			font-size: clamp(.95rem, .7rem + .8vmin, 1.75rem);
+			gap: .75em;
+			justify-content: center;
+		}
+
+		#social a {
+			align-items: center;
+			background-color: var(--button);
+			border: 1px solid var(--border);
+			border-radius: 999px;
+			display: inline-flex;
+			font-weight: 400;
+			gap: .6em;
+			padding: .7em 1.3em;
+			text-decoration: none;
+			transition: background-color .2s, border-color .2s, transform .2s;
+		}
+
+		#social a:hover {
+			background-color: var(--button-hover);
+			border-color: var(--muted);
+			transform: translateY(-1px);
+		}
+
+		#social a:active {
+			transform: none;
+		}
+
+		#social svg {
+			fill: currentColor;
+			flex: none;
+			height: 1.15em;
+			width: 1.15em;
+		}
+
+		#contact noscript {
+			color: var(--muted);
+			font-size: .85em;
+		}
+
+		/* Media queries. */
+		@media (min-width: 60rem) and (orientation: landscape) {
+			main {
+				flex-direction: row;
+				gap: calc(var(--space) * 1.5);
+				max-width: none;
+				text-align: left;
+				width: auto;
+			}
+
+			.portrait {
+				align-self: flex-start;
+				width: clamp(9rem, 22vmin, 14rem);
+			}
+
+			ul#tagline, #social {
+				justify-content: flex-start;
+			}
+		}
+
+		@media (max-width: 30rem) {
+			ul#tagline {
+				flex-direction: column;
+				gap: .2em;
+			}
+
+			ul#tagline li + li::before {
+				content: none;
+			}
+
+			#social {
+				display: grid;
+				grid-template-columns: repeat(3, 1fr);
+			}
+
+			#social a {
+				border-radius: 1rem;
+				flex-direction: column;
+				gap: .4em;
+				padding: .8em .5em;
+			}
+
+			#social svg {
+				height: 1.4em;
+				width: 1.4em;
+			}
+		}
+
+		@media (prefers-reduced-motion: reduce) {
+			.portrait img {
+				transition: none;
+			}
+
+			#social a {
+				transition: none;
+			}
+
+			#social a:hover {
+				transform: none;
+			}
+		}
+	</style>
+
+	<noscript>
+		<style>
+			.portrait img {
+				opacity: 1;
+			}
+		</style>
+	</noscript>
+
+	<script>
+		// Skip the avatar fade when it loads before the first frame.
+		let painted = false;
+		requestAnimationFrame(() => { painted = true; window.frameAt = performance.now(); });
+	</script>
+
+	<script type="application/ld+json">
+		{
+			"@context": "https://schema.org",
+			"@type": "ProfilePage",
+			"@id": "https://nathanael.shermett.me/#profile",
+			"url": "https://nathanael.shermett.me/",
+			"mainEntity": {
+				"@type": "Person",
+				"@id": "https://nathanael.shermett.me/#person",
+				"name": "Nathanael Shermett",
+				"givenName": "Nathanael",
+				"familyName": "Shermett",
+				"url": "https://nathanael.shermett.me/",
+				"image": "https://nathanael.shermett.me/images/nathanael.jpg",
+				"description": "Chicago-based product manager, software engineer, and pianist. Passionate about coffee, space movies, politics, and saving the world.",
+				"jobTitle": ["Product Manager", "Software Engineer"],
+				"birthPlace": {
+					"@type": "Place",
+					"name": "Tucson, Arizona"
+				},
+				"homeLocation": {
+					"@type": "Place",
+					"name": "Chicago, Illinois",
+					"address": {
+						"@type": "PostalAddress",
+						"addressLocality": "Chicago",
+						"addressRegion": "IL",
+						"addressCountry": "US"
+					}
+				},
+				"alumniOf": {
+					"@type": "CollegeOrUniversity",
+					"name": "Arizona State University"
+				},
+				"hasCredential": [
+					{
+						"@type": "EducationalOccupationalCredential",
+						"name": "B.S. Criminology and Criminal Justice",
+						"credentialCategory": "degree",
+						"recognizedBy": {
+							"@type": "CollegeOrUniversity",
+							"name": "Arizona State University"
+						}
+					},
+					{
+						"@type": "EducationalOccupationalCredential",
+						"name": "B.A. Psychology",
+						"credentialCategory": "degree",
+						"recognizedBy": {
+							"@type": "CollegeOrUniversity",
+							"name": "Arizona State University"
+						}
+					},
+					{
+						"@type": "EducationalOccupationalCredential",
+						"name": "B.A. Spanish (Linguistics)",
+						"credentialCategory": "degree",
+						"recognizedBy": {
+							"@type": "CollegeOrUniversity",
+							"name": "Arizona State University"
+						}
+					}
+				],
+				"knowsAbout": [
+					"Product Management",
+					"Software Engineering",
+					"Game Development",
+					"Unreal Engine",
+					"FinTech",
+					"Piano",
+					"Politics"
+				],
+				"knowsLanguage": ["en", "es"],
+				"sameAs": [
+					"https://www.linkedin.com/in/nathanaelshermett",
+					"https://github.com/Nathanael-Shermett",
+					"https://mastodon.social/@NathanaelShermett"
+				]
+			}
+		}
+	</script>
+</head>
+<body>
+
+<main>
+	<div class="portrait">
+		<img src="images/avatar-224.webp" srcset="images/avatar-224.webp 224w, images/avatar.webp 448w" sizes="(min-width: 60rem) and (orientation: landscape) clamp(9rem, 22vmin, 14rem), clamp(7rem, 18vmin, 11rem)" alt="" width="448" height="448" onload="window.loadAt = performance.now(); window.paintedAtLoad = painted; if (!painted) this.style.transition = 'none'; this.classList.add('loaded')">
+	</div>
+
+	<div class="content">
+		<header>
+			<h1>Nathanael Shermett</h1>
+
+			<ul id="tagline">
+				<li>
+					Product&nbsp;Manager
+				</li>
+				<li>
+					Software&nbsp;Engineer
+				</li>
+			</ul>
+		</header>
+
+		<p class="bio">Chicago-based pianist. Passionate about coffee, space movies, politics, and saving the world.</p>
+
+		<div id="contact">
+			<span class="label">Get in touch</span>
+			<a href="#" id="email_link" class="email" data-user="leanahtan" data-website="em.ttemrehs"></a>
+			<noscript>Turn on JavaScript to see my email address.</noscript>
+		</div>
+
+		<nav id="social" aria-label="Social">
+			<a target="_blank"
+				href="https://www.linkedin.com/in/nathanaelshermett"
+				title="LinkedIn"
+			>
+				<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+					<path d="M4.98 3.5c0 1.381-1.11 2.5-2.48 2.5s-2.48-1.119-2.48-2.5c0-1.38 1.11-2.5 2.48-2.5s2.48 1.12 2.48 2.5zm.02 4.5h-5v16h5v-16zm7.982 0h-4.968v16h4.969v-8.399c0-4.67 6.029-5.052 6.029 0v8.399h4.988v-10.131c0-7.88-8.922-7.593-11.018-3.714v-2.155z" />
+				</svg>
+				<span>LinkedIn</span>
+			</a>
+			<a target="_blank"
+				href="https://github.com/Nathanael-Shermett"
+				title="GitHub"
+			>
+				<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+					<path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+				</svg>
+				<span>GitHub</span>
+			</a>
+			<a id="email_icon"
+				href="#" title="Email"
+			>
+				<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+					<path d="M12 12.713l-11.985-9.713h23.971l-11.986 9.713zm-5.425-1.822l-6.575-5.329v12.501l6.575-7.172zm10.85 0l6.575 7.172v-12.501l-6.575 5.329zm-1.557 1.261l-3.868 3.135-3.868-3.135-8.11 8.848h23.956l-8.11-8.848z" />
+				</svg>
+				<span>Email</span>
+			</a>
+		</nav>
+	</div>
+</main>
+
+<script>
+	// Transform the email links into hyperlinks.
+	const reversed_user = document.getElementById('email_link').getAttribute('data-user').split('').reverse().join('');
+	const reversed_website = document.getElementById('email_link').getAttribute('data-website').split('').reverse().join('');
+	const email = reversed_user + '@' + reversed_website;
+	document.getElementById('email_link').setAttribute('href', 'mailto:' + email);
+	document.getElementById('email_link').text = email;
+	document.getElementById('email_icon').setAttribute('href', 'mailto:' + email);
+</script>
+
+<p id="test-result" style="position:fixed;top:0;left:0;background:#000;color:#0f0;font:14px monospace;padding:4px">pending</p>
+<script>
+	setTimeout(() => {
+		const img = document.querySelector('.portrait img');
+		const nav = performance.getEntriesByType('resource').find(e => e.name.includes('avatar'));
+		document.getElementById('test-result').textContent = 'fade=' + (img.style.transition !== 'none') + ' paintedAtLoad=' + window.paintedAtLoad + ' firstFrame=' + Math.round(window.frameAt) + ' load=' + Math.round(window.loadAt) + ' transferSize=' + (nav ? nav.transferSize : 'n/a') + ' opacity=' + getComputedStyle(img).opacity + ' t=' + Date.now();
+	}, 1500);
+</script>
+</body>
+</html>
