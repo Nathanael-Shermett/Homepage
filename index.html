@@ -390,6 +390,12 @@
 		</style>
 	</noscript>
 
+	<script>
+		// Skip the avatar fade when it loads before the first frame.
+		let painted = false;
+		requestAnimationFrame(() => painted = true);
+	</script>
+
 	<script type="application/ld+json">
 		{
 			"@context": "https://schema.org",
@@ -476,7 +482,7 @@
 
 <main>
 	<div class="portrait">
-		<img src="images/avatar-224.webp" srcset="images/avatar-224.webp 224w, images/avatar.webp 448w" sizes="(min-width: 60rem) and (orientation: landscape) clamp(9rem, 22vmin, 14rem), clamp(7rem, 18vmin, 11rem)" alt="" width="448" height="448" onload="this.classList.add('loaded')">
+		<img src="images/avatar-224.webp" srcset="images/avatar-224.webp 224w, images/avatar.webp 448w" sizes="(min-width: 60rem) and (orientation: landscape) clamp(9rem, 22vmin, 14rem), clamp(7rem, 18vmin, 11rem)" alt="" width="448" height="448" onload="if (!painted) this.style.transition = 'none'; this.classList.add('loaded')">
 	</div>
 
 	<div class="content">
